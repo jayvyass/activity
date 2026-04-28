@@ -1,0 +1,46 @@
+{
+  "name": "PULSE — Move. Track. Conquer.",
+  "short_name": "PULSE",
+  "description": "Gen-Z fitness tracker for running, walking, and cycling with GPS and shareable workout maps.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07060f",
+  "theme_color": "#0a0a1a",
+  "categories": ["fitness", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start a Run",
+      "short_name": "Run",
+      "url": "./index.html#start",
+      "description": "Quick-start a running activity"
+    },
+    {
+      "name": "View History",
+      "short_name": "History",
+      "url": "./index.html#history",
+      "description": "See your past workouts"
+    }
+  ]
+}
